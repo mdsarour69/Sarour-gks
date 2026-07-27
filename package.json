@@ -1,0 +1,17 @@
+{
+  "name": "sarour-store-cloudflare-premium",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create sarour-store-db",
+    "db:migrate:local": "wrangler d1 migrations apply sarour-store-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply sarour-store-db --remote",
+    "check": "node --check src/worker.js && node --check public/app.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.24.3"
+  }
+}

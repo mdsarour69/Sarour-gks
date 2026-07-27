@@ -1,0 +1,15 @@
+name = "sarour-store"
+main = "src/worker.js"
+compatibility_date = "2026-07-27"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sarour-store-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[vars]
+PAYMENT_MODE = "sandbox"
